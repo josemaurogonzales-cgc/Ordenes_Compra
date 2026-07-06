@@ -1,0 +1,59 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Segoe UI',sans-serif; background:#f0f2f5; color:#333; min-height:100vh; }
+
+nav { background:#1a237e; padding:12px 24px; display:flex; align-items:center; gap:20px; }
+nav a, nav button { color:#fff; text-decoration:none; font-size:14px; padding:6px 12px; border-radius:4px; background:transparent; border:none; cursor:pointer; }
+nav a:hover, nav button:hover { background:rgba(255,255,255,.15); }
+nav .brand { font-weight:700; font-size:18px; margin-right:auto; }
+nav .user-email { color:rgba(255,255,255,.7); font-size:13px; }
+
+.container { max-width:1200px; margin:0 auto; padding:24px; }
+
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.header h1 { font-size:22px; color:#1a237e; }
+
+.btn { padding:8px 16px; border:none; border-radius:6px; cursor:pointer; font-size:14px; }
+.btn-primary { background:#1a237e; color:#fff; }
+.btn-primary:hover { background:#283593; }
+.btn-edit { background:#ffa000; color:#fff; }
+.btn-edit:hover { background:#ff8f00; }
+.btn-delete { background:#d32f2f; color:#fff; }
+.btn-delete:hover { background:#c62828; }
+.btn-sm { padding:4px 10px; font-size:12px; }
+.btn-secondary { background:#757575; color:#fff; }
+.btn-success { background:#388e3c; color:#fff; }
+.btn-success:hover { background:#2e7d32; }
+
+.table-container { background:#fff; border-radius:8px; overflow-x:auto; box-shadow:0 1px 3px rgba(0,0,0,.1); }
+.table { width:100%; border-collapse:collapse; min-width:700px; }
+.table th { background:#f5f5f5; padding:12px 16px; text-align:left; font-size:13px; font-weight:600; color:#666; border-bottom:2px solid #e0e0e0; white-space:nowrap; }
+.table td { padding:10px 16px; border-bottom:1px solid #f0f0f0; font-size:14px; }
+.table tbody tr:hover { background:#fafafa; }
+.empty-state { text-align:center; padding:40px; color:#999; }
+
+.modal-overlay { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,.5); display:flex; align-items:center; justify-content:center; z-index:1000; }
+.modal { background:#fff; border-radius:12px; padding:24px; width:500px; max-width:90%; max-height:80vh; overflow-y:auto; box-shadow:0 10px 40px rgba(0,0,0,.2); }
+.modal h3 { font-size:18px; color:#1a237e; margin-bottom:20px; }
+.modal-actions { display:flex; gap:8px; justify-content:flex-end; margin-top:20px; }
+
+.form-group { margin-bottom:15px; }
+.form-group label { display:block; font-size:13px; font-weight:600; color:#555; margin-bottom:4px; }
+.form-group input, .form-group select { width:100%; padding:8px 12px; border:1px solid #ddd; border-radius:6px; font-size:14px; }
+.form-group input:focus, .form-group select:focus { outline:none; border-color:#1a237e; }
+
+.login-page { display:flex; align-items:center; justify-content:center; min-height:100vh; background:#1a237e; }
+.login-card { background:#fff; padding:40px; border-radius:12px; width:400px; max-width:90%; box-shadow:0 10px 40px rgba(0,0,0,.3); }
+.login-card h1 { color:#1a237e; margin-bottom:8px; }
+.login-card p { color:#666; margin-bottom:24px; font-size:14px; }
+.login-card .error { color:#d32f2f; font-size:13px; margin-bottom:12px; text-align:center; }
+
+.dashboard-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.dashboard-card { background:#fff; border-radius:8px; padding:24px; box-shadow:0 1px 3px rgba(0,0,0,.1); text-align:center; cursor:pointer; transition:transform .15s,box-shadow .15s; }
+.dashboard-card:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(0,0,0,.15); }
+.dashboard-card h3 { color:#1a237e; font-size:18px; margin-bottom:8px; }
+.dashboard-card p { color:#666; font-size:13px; }
+.dashboard-card .count { font-size:32px; font-weight:700; color:#1a237e; margin-bottom:8px; }
+
+.filter-bar { display:flex; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+.filter-bar input, .filter-bar select { padding:8px 12px; border:1px solid #ddd; border-radius:6px; font-size:14px; flex:1; min-width:200px; }
+.filter-bar input:focus, .filter-bar select:focus { outline:none; border-color:#1a237e; }
